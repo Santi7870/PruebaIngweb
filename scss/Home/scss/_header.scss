@@ -1,0 +1,41 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  background-color: $color-negro;
+  color: $color-blanco;
+
+  &__logo {
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 1.2rem;
+  }
+
+  &__barra {
+    display: flex;
+    gap: 2rem;
+  }
+
+  &__link {
+    color: $color-blanco;
+    font-size: 0.9rem;
+
+    &:hover {
+      color: $color-naranja-claro;
+    }
+  }
+
+  &__carrito {
+    img {
+      width: 25px;
+      height: auto;
+      cursor: pointer;
+      transition: transform 0.2s;
+
+      &:hover {
+        transform: scale(1.1);
+      }
+    }
+  }
+}

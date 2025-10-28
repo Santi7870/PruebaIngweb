@@ -1,0 +1,394 @@
+
+$color-principal: #D87D4A;
+$color-blanco: #FFFFFF;
+$color-gris-claro: #F1F1F1;
+$color-negro: #101010;
+
+
+
+body {
+  font-family: "Manrope", sans-serif;
+  background-color: #FAFAFA;
+  color: $color-negro;
+  margin: 0;
+}
+
+
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  background-color: $color-negro;
+  color: $color-blanco;
+
+  &__logo {
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 1.2rem;
+  }
+
+  &__barra {
+    display: flex;
+    gap: 2rem;
+  }
+
+  &__link {
+    color: $color-blanco;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+
+  &__carrito img {
+    width: 25px;
+    height: auto;
+    cursor: pointer;
+  }
+}
+
+
+
+
+
+
+
+.Principal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5rem;
+  background-color: $color-negro;
+  color: $color-blanco;
+
+  &_contenedor {
+    max-width: 40%;
+  }
+
+  &__subtitle {
+    letter-spacing: 8px;
+    color: $color-gris-claro;
+    font-size: 0.9rem;
+  }
+
+  &__title {
+    color: $color-blanco;
+    font-size: 2.5rem;
+    margin: 1rem 0;
+  }
+
+  &__text {
+    color: $color-gris-claro;
+    margin-bottom: 1.5rem;
+  }
+
+  &__image img {
+    width: 700px;
+    max-width: 100%;
+    border-radius: 10px;
+    object-fit: contain;
+  }
+}
+
+.btn_Principal {
+  display: inline-block;
+  padding: 0.9rem 1.8rem;
+  text-decoration: none;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  background-color: $color-principal;
+  color: $color-blanco;
+  border-radius: 5px;
+}
+
+
+
+
+
+
+.Caracteristicas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 5rem;
+  background-color: $color-blanco;
+}
+
+.Caracteristica {
+  background-color: $color-gris-claro;
+  text-align: center;
+  padding: 2rem;
+  border-radius: 10px;
+
+  img {
+    width: 250px;
+    height: auto;
+  }
+
+  &_tittle {
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 1rem 0;
+  }
+
+  .btn_Caracteristica {
+    color: $color-principal;
+    font-weight: 700;
+    border: none;
+    background: none;
+    cursor: pointer;
+  }
+}
+
+
+
+
+
+
+
+.Parlantes {
+  padding: 5rem 10%;
+
+  &_Contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem;
+    background-color: $color-principal;
+    border-radius: 10px;
+  }
+
+  img {
+    width: 350px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  &_info {
+    color: $color-blanco;
+    max-width: 400px;
+  }
+
+  &_tittle {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  &__text {
+    margin-bottom: 1.5rem;
+  }
+
+  .btn_Parlantes {
+    background-color: $color-negro;
+    color: $color-blanco;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+  }
+}
+
+
+
+
+
+.ParlantesPromo {
+  padding: 3rem 10%;
+
+  &_Contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem;
+    background-color: #c5bdb8;
+    border-radius: 10px;
+  }
+
+  img {
+    width: 350px;
+    height: auto;
+    object-fit: contain;
+    order: 2;
+  }
+
+  &_tittle {
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  .btn_ParlantesPromo {
+    background-color: $color-negro;
+    color: $color-blanco;
+    padding: 0.7rem 1.3rem;
+    border-radius: 5px;
+    border: none;
+  }
+}
+
+
+
+
+
+.EARPHONES {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  padding: 2rem 10%;
+  background-color: $color-blanco;
+
+  &_1_Contenedor {
+    background-color: $color-blanco;
+    height: auto;
+  }
+
+  &_Contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    background-color: $color-principal;
+    border-radius: 10px;
+    width: 100%;
+    height: 250px;
+  }
+
+  img {
+    width: 515px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .btn_EARPHONES {
+    background-color: $color-negro;
+    color: $color-blanco;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    border: none;
+  }
+}
+
+
+
+
+
+
+.biografia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 4rem 10%;
+
+  &__imagen img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    justify-self: center;
+  }
+
+  &__titulo {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  &__texto {
+    color: $color-negro;
+  }
+}
+
+
+
+
+
+.footer {
+  background-color: $color-negro;
+  color: $color-blanco;
+  text-align: left;
+  padding: 5rem;
+   
+
+  &__texto {
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    color: $color-gris-claro;
+  }
+}
+
+.Fin {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem;
+  background-color: $color-negro;
+  color: white;
+
+  &_contenedor {
+    max-width: 40%;
+  }
+}
+
+
+
+
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+    gap: 1rem;
+
+    &__barra {
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+  }
+
+  .Principal {
+    flex-direction: column;
+    text-align: center;
+    padding: 3rem 1.5rem;
+
+    &_contenedor {
+      max-width: 100%;
+    }
+
+    &__image img {
+      width: 100%;
+      max-width: 400px;
+      margin-top: 2rem;
+    }
+  }
+
+  .Caracteristicas {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 2rem;
+  }
+
+  .Parlantes_Contenedor,
+  .ParlantesPromo_Contenedor,
+  .EARPHONES_Contenedor {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .biografia {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .footer {
+    padding: 1.5rem;
+    font-size: 0.9rem;
+  }
+  .Fin{
+    padding: 1.5rem;
+    font-size: 0.9rem;
+  }
+}

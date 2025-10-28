@@ -1,0 +1,239 @@
+body {
+  font-family: "Manrope", sans-serif;
+  background-color: #FAFAFA;
+  color: #101010;
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  background-color: #101010;
+  color: #FFFFFF;
+}
+.header__logo {
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 1.2rem;
+}
+.header__barra {
+  display: flex;
+  gap: 2rem;
+}
+.header__link {
+  color: #FFFFFF;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.header__carrito img {
+  width: 25px;
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn_HEADPHONES {
+  background-color: #101010;
+  color: #FFFFFF;
+  padding: 0.7rem 1.3rem;
+  border-radius: 5px;
+  border: none;
+}
+
+.Principal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem;
+  background-color: #101010;
+  color: #FFFFFF;
+}
+.Principal__title {
+  color: #FFFFFF;
+  font-size: 2.5rem;
+  margin: 1rem 0;
+}
+
+.MARKII {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: #FFFFFF;
+  color: #FFFFFF;
+}
+.MARKII_contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem;
+  gap: 4rem;
+}
+.MARKII_info {
+  padding: 5rem;
+  background-color: #FFFFFF;
+  color: rgb(2, 1, 1);
+  justify-content: center;
+}
+.MARKII__subtitle {
+  color: rgb(211, 164, 77);
+  justify-content: center;
+}
+.MARKII__title {
+  color: #101010;
+  justify-content: center;
+}
+.MARKII img {
+  border-radius: 4%;
+}
+.MARKII .btn_HEADPHONES {
+  background-color: #101010;
+  color: #FFFFFF;
+  padding: 0.7rem 1.3rem;
+  border-radius: 5px;
+  border: none;
+}
+
+.MARKI {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: #FFFFFF;
+  color: #FFFFFF;
+}
+.MARKI_contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem;
+  gap: 4rem;
+}
+.MARKI_info {
+  padding: 3rem;
+  background-color: #FFFFFF;
+  color: rgb(2, 1, 1);
+  justify-content: center;
+}
+.MARKI img {
+  border-radius: 4%;
+  order: 1;
+}
+.MARKI__title {
+  color: #101010;
+  justify-content: center;
+}
+
+.XX59 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: #FFFFFF;
+  color: #FFFFFF;
+}
+.XX59_contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem;
+  gap: 4rem;
+}
+.XX59_info {
+  padding: 3rem;
+  background-color: #FFFFFF;
+  color: rgb(2, 1, 1);
+  justify-content: center;
+}
+.XX59 img {
+  border-radius: 4%;
+}
+.XX59__title {
+  color: #101010;
+  justify-content: center;
+}
+
+.Promo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 5rem;
+  background-color: #FFFFFF;
+}
+.Promo_contenedor {
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  border-radius: 10px;
+  background-color: #ece4e4;
+}
+.Promo img {
+  width: 350px;
+  height: auto;
+}
+
+.biografia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 4rem 10%;
+}
+.biografia__imagen img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  justify-self: right;
+}
+.biografia__titulo {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.biografia__texto {
+  color: #101010;
+}
+.biografia__info {
+  color: #101010;
+  order: 1;
+}
+.biografia__imagen {
+  order: 2;
+  justify-self: right;
+}
+
+.Fin {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5rem;
+  background-color: #101010;
+  color: #FFFFFF;
+}
+.Fin_contenedor {
+  max-width: 40%;
+}
+.Fin__title {
+  color: #FFFFFF;
+  font-size: 2.5rem;
+  margin: 1rem 0;
+}
+.Fin__text {
+  color: #F1F1F1;
+  margin-bottom: 1.5rem;
+}
+
+.footer {
+  background-color: #101010;
+  color: #FFFFFF;
+  text-align: left;
+  padding: 5rem;
+}
+.footer__texto {
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  color: #F1F1F1;
+}
+
+/*# sourceMappingURL=headphones.css.map */

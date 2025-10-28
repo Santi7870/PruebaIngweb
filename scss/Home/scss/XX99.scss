@@ -1,0 +1,306 @@
+
+$color-principal: #D87D4A;
+$color-blanco: #FFFFFF;
+$color-gris-claro: #F1F1F1;
+$color-negro: #101010;
+
+
+
+body {
+  font-family: "Manrope", sans-serif;
+  background-color: #FAFAFA;
+  color: $color-negro;
+  margin: 0;
+}
+
+
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  background-color: $color-negro;
+  color: $color-blanco;
+
+  &__logo {
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 1.2rem;
+  }
+
+  &__barra {
+    display: flex;
+    gap: 2rem;
+  }
+
+  &__link {
+    color: $color-blanco;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+
+  &__carrito img {
+    width: 25px;
+    height: auto;
+    cursor: pointer;
+  }
+}
+
+
+.XX99 {
+  display: flex;
+  justify-content: center;
+  padding: 3rem;
+  background-color: white;
+
+  &_contenedor {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    max-width: 1000px;
+  }
+
+  &_imagen img {
+    width: 300px;
+    border-radius: 8px;
+  }
+
+  &_info {
+    max-width: 400px;
+
+    .XX99__subtitle {
+      color: chocolate;
+      font-size: 0.9rem;
+      letter-spacing: 2px;
+      margin-bottom: 0.5rem;
+    }
+
+
+
+
+  }
+
+
+  .btn_XX99 {
+    background-color: chocolate;
+    color: white;
+    padding: 1rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+  }
+}
+
+
+
+.Features {
+  display: flex;
+  justify-content: center;
+  padding: 3rem;
+  background-color: white;
+  color: black;
+
+  &_contenedor {
+    display: flex;
+    justify-content: space-between;
+    gap: 4rem;
+    max-width: 1000px;
+    width: 100%;
+  }
+
+  &_info {
+    flex: 2; // ocupa más espacio
+  }
+
+  &_box {
+    flex: 1; // ocupa menos espacio
+  }
+
+  .Features_title,
+  .Features_title2 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+  }
+
+  .Features__texto {
+    line-height: 1.6;
+    font-size: 1rem;
+    color: #555;
+  }
+    .Features__texto2 {
+    line-height: 1.6;
+    font-size: 1rem;
+    color: #555;
+  }
+
+    .Features__texto4 {
+    line-height: 1.6;
+    font-size: 1rem;
+    color: #555;
+    padding: 2%;
+  }
+
+  .Features__texto2 {
+    line-height: 2;
+    font-size: 1rem;
+    color: #555;
+
+  }
+}
+
+
+.Album {
+  display: flex;
+  justify-content: center;
+  padding: 3rem;
+  background-color: white;
+
+  &_container {
+    display: flex;
+    gap: 2rem;
+    max-width: 1000px;
+    width: 100%;
+  }
+
+  &_fotos1 {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    flex: 1; 
+    img {
+      width: 100%;
+      border-radius: 10px;
+    }
+  }
+
+  &_fotos2 {
+    flex: 2; 
+
+    img {
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.biografia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 4rem 10%;
+  
+
+
+  &__imagen img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    justify-self: right;
+  }
+
+  &__titulo {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  &__texto {
+    color: $color-negro;
+
+  }
+
+    &__info {
+    color: $color-negro;
+      order: 1;
+
+      
+  }
+
+    &__imagen {
+    order: 2;
+    justify-self: right;
+
+  }
+
+
+}
+
+.Fin {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5rem;
+  background-color: $color-negro;
+  color: $color-blanco;
+
+  &_contenedor {
+    max-width: 40%;
+  }
+
+
+
+  &__title {
+    color: $color-blanco;
+    font-size: 2.5rem;
+    margin: 1rem 0;
+  }
+
+  &__text {
+    color: $color-gris-claro;
+    margin-bottom: 1.5rem;
+  }
+
+}
+
+.footer {
+  background-color: $color-negro;
+  color: $color-blanco;
+  text-align: left;
+  padding: 5rem;
+   
+
+
+
+  &__texto {
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    color: $color-gris-claro;
+  }
+}

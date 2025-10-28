@@ -1,0 +1,378 @@
+$color-principal: chocolate;
+$color-blanco: #FFFFFF;
+$color-negro: #101010;
+$color-dorado: rgb(211, 164, 77);
+$color-principal: #D87D4A;
+$color-blanco: #FFFFFF;
+$color-gris-claro: #F1F1F1;
+$color-negro: #101010;
+
+body {
+  font-family: "Manrope", sans-serif;
+  background-color: #FAFAFA;
+  color: $color-negro;
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  background-color: $color-negro;
+  color: $color-blanco;
+
+  &__logo {
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 1.2rem;
+  }
+
+  &__barra {
+    display: flex;
+    gap: 2rem;
+  }
+
+  &__link {
+    color: $color-blanco;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+
+  &__carrito img {
+    width: 25px;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+
+
+}
+
+.Principal {
+  display: flex;
+  justify-content: center; 
+  align-items: center;       
+  background-color: $color-negro;
+  color: $color-blanco;
+  text-align: center;
+}
+
+
+
+.ZX9 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: $color-blanco;
+  color: $color-blanco;
+
+  &_contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5rem;
+    gap: 4rem;
+  }
+
+  &_info {
+    padding: 5rem;
+    background-color: $color-blanco;
+    color: rgb(2, 1, 1);
+    justify-content: center;
+  }
+
+  &__subtitle {
+    color: $color-dorado;
+    justify-content: center;
+  }
+
+  &__title {
+    color: $color-negro;
+    justify-content: center;
+  }
+
+  img {
+    border-radius: 4%;
+  }
+
+
+}
+
+
+.ZX7 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: $color-blanco;
+  color: $color-blanco;
+
+  &_contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5rem;
+    gap: 4rem;
+  }
+
+  &_info {
+    padding: 5rem;
+    background-color: $color-blanco;
+    color: rgb(2, 1, 1);
+    justify-content: center;
+  }
+
+  &__subtitle {
+    color: $color-dorado;
+    justify-content: center;
+  }
+
+  &__title {
+    color: $color-negro;
+    justify-content: center;
+  }
+
+  img {
+    border-radius: 4%;
+  }
+
+
+}
+
+
+  .btn_SPEAKERS{
+    background-color: $color-negro;
+    color: $color-blanco;
+    padding: 0.7rem 1.3rem;
+    border-radius: 5px;
+    border: none;
+  }
+
+
+  .Promo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 5rem;
+  background-color: $color-blanco;
+
+  &_contenedor{
+    align-items: center;
+  text-align: center;
+  padding: 2rem;
+  border-radius: 10px;
+  background-color: #ece4e4;
+  }
+
+  img {
+    width: 350px;
+    height: auto;
+  }
+
+
+}
+
+.biografia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 4rem 10%;
+  
+
+
+  &__imagen img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    justify-self: right;
+  }
+
+  &__titulo {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  &__texto {
+    color: $color-negro;
+
+  }
+
+    &__info {
+    color: $color-negro;
+      order: 1;
+
+      
+  }
+
+    &__imagen {
+    order: 2;
+    justify-self: right;
+
+  }
+
+
+}
+
+.Fin {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5rem;
+  background-color: $color-negro;
+  color: $color-blanco;
+
+  &_contenedor {
+    max-width: 40%;
+  }
+
+
+
+  &__title {
+    color: $color-blanco;
+    font-size: 2.5rem;
+    margin: 1rem 0;
+  }
+
+  &__text {
+    color: $color-gris-claro;
+    margin-bottom: 1.5rem;
+  }
+
+}
+
+.footer {
+  background-color: $color-negro;
+  color: $color-blanco;
+  text-align: left;
+  padding: 5rem;
+   
+
+
+
+  &__texto {
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    color: $color-gris-claro;
+  }
+}
+
+@media (max-width: 1024px) {
+
+  .header {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .header__barra {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .ZX9_contenedor,
+  .ZX7_contenedor {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem;
+    gap: 2rem;
+  }
+
+  .ZX9_info,
+  .ZX7_info {
+    padding: 1rem;
+  }
+
+  .Promo {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 2rem;
+  }
+
+  .biografia {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .biografia__imagen img {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .Fin {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  body {
+    font-size: 0.95rem;
+  }
+
+  .header {
+    padding: 1rem;
+  }
+
+  .header__logo {
+    font-size: 1rem;
+  }
+
+  .header__barra {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .ZX9_contenedor,
+  .ZX7_contenedor {
+    flex-direction: column;
+    padding: 1.5rem;
+  }
+
+  .Promo {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+
+  .Promo img {
+    width: 100%;
+  }
+
+  .biografia {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+  }
+
+  .biografia__imagen img {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .Fin {
+    flex-direction: column;
+    padding: 2rem;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .footer__texto {
+    font-size: 0.8rem;
+  }
+}
+
+
+
+
+
+
+
+
+

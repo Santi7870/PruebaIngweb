@@ -1,0 +1,316 @@
+body {
+  font-family: "Manrope", sans-serif;
+  background-color: #FAFAFA;
+  color: #101010;
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  background-color: #101010;
+  color: #FFFFFF;
+}
+.header__logo {
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 1.2rem;
+}
+.header__barra {
+  display: flex;
+  gap: 2rem;
+}
+.header__link {
+  color: #FFFFFF;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.header__carrito img {
+  width: 25px;
+  height: auto;
+  cursor: pointer;
+}
+
+.Principal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5rem;
+  background-color: #101010;
+  color: #FFFFFF;
+}
+.Principal_contenedor {
+  max-width: 40%;
+}
+.Principal__subtitle {
+  letter-spacing: 8px;
+  color: #F1F1F1;
+  font-size: 0.9rem;
+}
+.Principal__title {
+  color: #FFFFFF;
+  font-size: 2.5rem;
+  margin: 1rem 0;
+}
+.Principal__text {
+  color: #F1F1F1;
+  margin-bottom: 1.5rem;
+}
+.Principal__image img {
+  width: 700px;
+  max-width: 100%;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.btn_Principal {
+  display: inline-block;
+  padding: 0.9rem 1.8rem;
+  text-decoration: none;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  background-color: #D87D4A;
+  color: #FFFFFF;
+  border-radius: 5px;
+}
+
+.Caracteristicas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 5rem;
+  background-color: #FFFFFF;
+}
+
+.Caracteristica {
+  background-color: #F1F1F1;
+  text-align: center;
+  padding: 2rem;
+  border-radius: 10px;
+}
+.Caracteristica img {
+  width: 250px;
+  height: auto;
+}
+.Caracteristica_tittle {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 1rem 0;
+}
+.Caracteristica .btn_Caracteristica {
+  color: #D87D4A;
+  font-weight: 700;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.Parlantes {
+  padding: 5rem 10%;
+}
+.Parlantes_Contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem;
+  background-color: #D87D4A;
+  border-radius: 10px;
+}
+.Parlantes img {
+  width: 350px;
+  height: auto;
+  object-fit: contain;
+}
+.Parlantes_info {
+  color: #FFFFFF;
+  max-width: 400px;
+}
+.Parlantes_tittle {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.Parlantes__text {
+  margin-bottom: 1.5rem;
+}
+.Parlantes .btn_Parlantes {
+  background-color: #101010;
+  color: #FFFFFF;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+.ParlantesPromo {
+  padding: 3rem 10%;
+}
+.ParlantesPromo_Contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem;
+  background-color: #c5bdb8;
+  border-radius: 10px;
+}
+.ParlantesPromo img {
+  width: 350px;
+  height: auto;
+  object-fit: contain;
+  order: 2;
+}
+.ParlantesPromo_tittle {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.ParlantesPromo .btn_ParlantesPromo {
+  background-color: #101010;
+  color: #FFFFFF;
+  padding: 0.7rem 1.3rem;
+  border-radius: 5px;
+  border: none;
+}
+
+.EARPHONES {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  padding: 2rem 10%;
+  background-color: #FFFFFF;
+}
+.EARPHONES_1_Contenedor {
+  background-color: #FFFFFF;
+  height: auto;
+}
+.EARPHONES_Contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background-color: #D87D4A;
+  border-radius: 10px;
+  width: 100%;
+  height: 250px;
+}
+.EARPHONES img {
+  width: 515px;
+  height: auto;
+  object-fit: contain;
+}
+.EARPHONES .btn_EARPHONES {
+  background-color: #101010;
+  color: #FFFFFF;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  border: none;
+}
+
+.biografia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 4rem 10%;
+}
+.biografia__imagen img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  justify-self: center;
+}
+.biografia__titulo {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.biografia__texto {
+  color: #101010;
+}
+
+.footer {
+  background-color: #101010;
+  color: #FFFFFF;
+  text-align: left;
+  padding: 5rem;
+}
+.footer__texto {
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  color: #F1F1F1;
+}
+
+.Fin {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5rem;
+  background-color: #101010;
+  color: #FFFFFF;
+}
+.Fin_contenedor {
+  max-width: 40%;
+}
+.Fin__title {
+  color: #FFFFFF;
+  font-size: 2.5rem;
+  margin: 1rem 0;
+}
+.Fin__text {
+  color: #F1F1F1;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+    gap: 1rem;
+  }
+  .header__barra {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .Principal {
+    flex-direction: column;
+    text-align: center;
+    padding: 3rem 1.5rem;
+  }
+  .Principal_contenedor {
+    max-width: 100%;
+  }
+  .Principal__image img {
+    width: 100%;
+    max-width: 400px;
+    margin-top: 2rem;
+  }
+  .Caracteristicas {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 2rem;
+  }
+  .Parlantes_Contenedor,
+  .ParlantesPromo_Contenedor,
+  .EARPHONES_Contenedor {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem;
+  }
+  .biografia {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 2rem;
+  }
+  .footer {
+    padding: 1.5rem;
+    font-size: 0.9rem;
+  }
+  .Fin {
+    padding: 1.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
